@@ -1,0 +1,12 @@
+{
+  "name": "linkedin-content-to-clients",
+  "version": "1.0.0",
+  "description": "Write client-attracting content from your ideal client's stuck moments, plus a diagnostic quiz that sorts readers into yes, maybe and no.",
+  "author": {
+    "name": "SenninWeb",
+    "url": "https://senninweb.com/en"
+  },
+  "homepage": "https://senninweb.com/en",
+  "license": "MIT",
+  "keywords": ["linkedin", "content", "copywriting", "carousel", "lead-generation", "hooks"]
+}
